@@ -7,7 +7,8 @@ Basic use of libpsinc is as straightforward creating a Camera object, hooking in
 	this.camera.Acquired += i => this.Render(i as System.Drawing.Bitmap);
 	this.camera.Initialise();
 ```
-A more complete example of use can be found in the example application in the repository (and remember to call Dispose() on the camera when you've finished with it).
+Remember to call Dispose() on the camera when you've finished with it.
+A more complete example of use can be found in the [example application](https://github.com/emergent-design/libpsinc/tree/master/cs/example).
 
 * [Connecting to Cameras](Connecting)
 * [Camera Control](Camera Control)
