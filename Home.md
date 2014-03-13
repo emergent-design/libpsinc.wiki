@@ -182,12 +182,12 @@ A prox card reader. Hook into the CardPresented event to receive the data read f
 The electronic lock output on the camera can be controlled through the SimpleLock helper class. Simply construct it and after camera connection is complete you can send either Lock or Unlock signals:
 
 ```csharp
-	this.lock = new SimpleLock(this.camera)
+	this.door = new SimpleLock(this.camera)
 	...
 	// After the camera is connected you can then issue lock...
-	this.lock.Lock();
+	this.door.Lock();
 	// ...And unlock signals
-	this.lock.Unlock();
+	this.door.Unlock();
 ```
 
 * **LED array**
