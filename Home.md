@@ -143,7 +143,7 @@ Note that while the camera is paused you won't get timely ConnectionChanged even
 ## Devices ##
 Devices are either physical peripherals that can be connected to the camera or are "virtual" devices that provide some added functionality or information about the camera hardware. libpsinc provides some helper classes that make using many of these Devices trivial - and some are trivial to use to begin with.
 
-### Devices with helper "handlers" ###
+### Devices with helper handlers ###
 These devices can easily by used by instantiating the relevant class from the **libpsinc.device** namespace, though can still be accessed directly through the Camera.Devices property should you so wish.
 
 To attach a device handler to the camera, simply create the device and pass the Camera it resides on in to the constructor. Once the camera is connected, the device is live:
@@ -236,8 +236,21 @@ The following devices do not have handlers; you must access them directly throug
 This is the user-settable device name. When written, this is stored on the camera and used alongside the immutable serial number to modify the USB descriptors the camera provides so that cameras can be easily identified and selected at connection.
 ```csharp
 	//Remember to wait until the camera is connected before performing Device access
+	this.camera.Devices["Name"].Write("testname");
 	string name = this.camera.Devices["Name"].ReadString();
 ```
-* Storage
-* Defaults
-* Query
+* **Storage**
+There are two areas of generic storage available on the Camera; Storage 0 has a capacity of 502 bytes and Storage 1 has a capacity of 127 bytes. These areas can be used to store any useful data (for example, the lens correction parameters for a camera can be stored on-board and then retrieved for application whenever it's used). These storage areas expect to deal with raw byte[] data.
+```csharp
+	//Remember to wait until the camera is connected before performing Device access
+	this.camera.Devices["Storage0"].Write((byte[])example);
+	byte[] retrieved = this.camera.Devices["Storage0"].Read();
+```
+* **Defaults**
+The Defaults device configures the default values that the camera sets at startup. It's not recommended that you modify these defaults as these are known safe values and will allow a camera that has been misconfigured to recover by resetting it to defaults or power cycling; it's safer to store your application-specific defaults locally and set up the camera after it has connected.
+
+* **Query**
+The Query device is used internally by libpsinc to determine the type of imaging chip and which devices the Camera firmware supports (note that the camera can only report what devices it supports - not which devices are physically connected).
+
+* **Secure Lock**
+The Secure Lock device operates similarly to the electronic lock, but using an encrypted channel to prevent man-in-the-middle attacks between PC, camera and lock. If you need to work with the secure lock, get in touch with [PSI](http://www.psi-ltd.com/) for further details.
