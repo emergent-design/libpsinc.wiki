@@ -144,7 +144,7 @@ Note that while the camera is paused you won't get timely ConnectionChanged even
 Devices are either physical peripherals that can be connected to the camera or are "virtual" devices that provide some added functionality or information about the camera hardware. libpsinc provides some helper classes that make using many of these Devices trivial - and some are trivial to use to begin with.
 
 ### Devices with helper handlers ###
-These devices can easily by used by instantiating the relevant class from the **libpsinc.device** namespace, though can still be accessed directly through the Camera.Devices property should you so wish.
+These devices can easily be used by instantiating the relevant class from the **libpsinc.device** namespace, though can still be accessed directly through the Camera.Devices property should you so wish.
 
 To attach a device handler to the camera, simply create the device and pass the Camera it resides on in to the constructor. Once the camera is connected, the device is live:
 ```csharp
@@ -240,7 +240,7 @@ This is the user-settable device name. When written, this is stored on the camer
 	string name = this.camera.Devices["Name"].ReadString();
 ```
 * **Storage**
-There are two areas of generic storage available on the Camera; Storage 0 has a capacity of 502 bytes and Storage 1 has a capacity of 127 bytes. These areas can be used to store any useful data (for example, the lens correction parameters for a camera can be stored on-board and then retrieved for application whenever it's used). These storage areas expect to deal with raw byte[] data.
+There are two areas of generic storage available on the Camera; Storage 0 has a capacity of 502 bytes and Storage 1 has a capacity of 127 bytes. These areas can be used to store any useful data (for example, the lens correction parameters for a camera can be stored on-board and then retrieved for application whenever it's used).
 ```csharp
 	//Remember to wait until the camera is connected before performing Device access
 	this.camera.Devices["Storage0"].Write((byte[])example);
