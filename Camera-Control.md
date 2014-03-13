@@ -16,10 +16,10 @@ The one common feature that isn't accessed through the Aliases property is the f
 
 ### Chip-specific features ###
 More esoteric features of a chip must be accessed using the feature name as declared in the embedded xml.
-To use one of these features, first look it up in the xml file and take note of the feature name for use thus:
+To use one of these, first look it up in the xml file and take note of the feature name for use thus:
 
 ```csharp
 	this.camera.Features["Black Level Calibration Value"].Value = 100;
 ```
 
-Both Common and Chip-specific Features are written to the camera when they are set, but rather than causing a read from the camera whenever they are read a local cache of the feature values is maintained. When the camera connection is made, all features are synchronised with the camera and from that point on should normally only be changed by the current connection (so the cache should remain synchronised). If you suspect a feature may have changed on the hardware for some reason you can call Refresh() on the feature in question prior to reading its value, though unless a feature is specifically stated to behave in such a way this is unlikely to occur.
+Both Common and Chip-specific Features are written to the camera when they are set, but rather than causing a read from the camera whenever they are read a local cache of the feature values is maintained. When the camera connection is made, all features are synchronised and from that point on should normally only be changed by the current connection (so the cache should remain in synch). If you suspect a value may have changed on the hardware for some reason you can call Refresh() on the feature in question prior to reading it, though unless a feature is specifically stated to behave in such a way this is unlikely to occur.
