@@ -63,4 +63,4 @@ If you don't want to keep streaming images from the camera constantly, you can p
 	this.camera.Resume();
 
 ```
-Note that while the camera is paused you won't get timely ConnectionChanged events as these are emitted by the main thread of the camera.
+Note that while paused you won't get timely ConnectionChanged events as these are emitted by the main thread of the camera.
