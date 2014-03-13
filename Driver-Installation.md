@@ -22,7 +22,7 @@ On Windows, the simplest way to install the PSI camera is using [zadig](http://z
 * Simply download the version of zadig that is appropriate for your platform.
 * Ensure the camera is plugged in.
 * Run zadig and from the _Options_ menu select _List All Devices_.
-* The camera should be called _ASC_L_ or _PSILOC_ but if the name is different it will have the USB ID `0525 AACA`.
+* The camera should be called "ASC_L" or "PSILOC" but if the name is different it will have the USB ID `0525 AACA`.
 * Choose the appropriate driver from the drop-down (WinUSB is recommended, but if you have trouble communicating with the camera please try libusb-win32.
 * Click the install button.
 
