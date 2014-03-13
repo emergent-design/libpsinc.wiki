@@ -211,13 +211,13 @@ The LED array, if fitted, is a bank of five multicoloured LEDs. They can be issu
 ```
 
 * **LED pair**
-The LED pair, if fitted, is a pair of multicolour LEDs. This is a similar, but much simpler, signalling device to the LED Array and is also simpler to use. The colour of both LEDs is set in one call through the Device:
+The LED pair, if fitted, is a pair of multicolour LEDs. This is a similar, but much simpler, signalling device to the LED Array and is commensurately simpler to use. The colour of both LEDs is set in one call through the Device:
 
 ```csharp
 	this.led = new LEDPair(this.camera);
 	...
 	// After connection, when appropriate...
-	this.led.flush(LEDPair.Colour.Red, LEDPair.Colour.Green);
+	this.led.Flush(LEDPair.Colour.Red, LEDPair.Colour.Green);
 ```
 
 * **Serial number**
