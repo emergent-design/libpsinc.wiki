@@ -11,6 +11,7 @@ Remember to call Dispose() on the camera when you've finished with it.
 A more complete example of use can be found in the [example application](https://github.com/emergent-design/libpsinc/tree/master/cs/example).
 
 ##Further information##
+####[Driver Installation](Installation)####
 ####[Connecting to Cameras](Connecting)####
 ####[Camera Control](Camera Control)####
 ####[Capturing Images](Capturing Images)####
