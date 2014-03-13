@@ -1,11 +1,11 @@
-Once the camera is initialised, it will begin capturing images immediately. All you need to do to get access to the captures images is to handle the Acquired event:
+Once the camera is initialised, it will begin capturing images immediately. All you need to do to get access to the captured images is to handle the Acquired event:
 ```csharp
 	this.camera.Acquired += i => this.OnCapture(i as Bitmap);
 ```
 And do whatever you want with the image you just received.
 
 ### Custom image handlers ###
-By default libpsinc produces images as System.Drawing.Bitmap objects. For many applications this is perfectly adequate, but if you'd rather receive your images in some other format you just need to produce an image handler for libpsinc to use when converting the data from the camera into an object. When you receive the Acquired event, simply cast the image to the appropriate type:
+By default libpsinc produces images as System.Drawing.Bitmap objects. For many applications this is perfectly adequate, but if you'd rather receive your images in some other format you just need to implement an image handler for libpsinc to use when converting the data from the camera into an object. When you receive the Acquired event, simply cast the image to the appropriate type:
 ```csharp
 // An image handler for Gtk applications that produces a Pixbuf image
 public class GtkImageHandler : ImageHandler
@@ -63,4 +63,4 @@ If you don't want to keep streaming images from the camera constantly, you can p
 	this.camera.Resume();
 
 ```
-Note that while paused you won't get timely ConnectionChanged events as these are emitted by the main thread of the camera.
+Note that while paused you won't get timely ConnectionChanged events as these are emitted by the main camera thread.
