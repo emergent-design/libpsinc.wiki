@@ -1,4 +1,3 @@
-## Devices ##
 Devices are either physical peripherals that can be connected to the camera or are "virtual" devices that provide some added functionality or information about the camera hardware. libpsinc provides some helper classes that make using many of these Devices trivial - and some are trivial to use to begin with.
 
 ### Devices with helper handlers ###
