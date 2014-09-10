@@ -81,3 +81,9 @@ builds and therefore cannot be linked into a debug msvc build. It should be triv
 to produce both debug and release builds.~~
 
 There is now a premake5 script that supports debug/release and x32/x64 configurations when generating visual studio solutions without affecting the standard linux build. At the time of writing premake5 was available as a [nightly release](http://sourceforge.net/projects/premake/files/Premake/nightlies/).
+
+premake5 also supports VS2013 as an action:
+
+```cmd
+> premake5 vs2013
+```
