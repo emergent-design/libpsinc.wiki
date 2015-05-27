@@ -1,5 +1,3 @@
-# USB Protocol
-
 ## Command Message
 
 <table>
