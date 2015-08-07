@@ -24,11 +24,11 @@ Prerequisites
 Linux
 -----
 
-Install the libemergent library or build it from source.
+Install the libemergent library.
 
 ```bash
 $ sudo apt-get install build-essential libusb-1.0-0-dev
-$ premake4 gmake
+$ premake5 gmake
 $ make
 ```
 
@@ -42,17 +42,16 @@ Windows (mingw)
   * Download the [libusb](http://sourceforge.net/projects/libusb/files/libusb-1.0/) Windows binary image.
     * Copy the libusb-1.0 header directory to `{path-to-mingw}/include`.
     * Copy the appropriate MinGW dll to `{path-to-mingw}/lib`.
-  * Build libemergent
+  * Download libemergent
     * Copy the emergent header directory to `{path-to-mingw}/include`.
-    * Copy the emergent dll to `{path-to-mingw}/lib`.
 
 ```cmd
-> premake4 gmake
+> premake5 gmake
 > mingw32-make
 ```
 
 To build a 64-bit library you will need to install the appropriate version of [MinGW](http://mingw-w64.sourceforge.net/) 
-and possibly build the FreeImage library manually.
+and dependencies.
 
 
 Windows (msvc)
@@ -63,7 +62,7 @@ Windows (msvc)
   * Copy the emergent header directory to the include folder of libpsinc.
 
 ```cmd
-> premake4 vs2010
+> premake5 vs2010
 ```
 
 The generated solution can then be opened in Visual Studio, updated to the latest version and then
@@ -73,9 +72,9 @@ built.
 `__declspec(dllexport)` and `__declspec(dllimport)`.
 
 To build a msvc project that uses libpsinc you must ensure that all of the headers described above can be found 
-and the project must link against emergent.lib, psinc.lib, FreeImage.lib and libusb-1.0.lib.
+and the project must link against psinc.lib, FreeImage.lib and libusb-1.0.lib.
 
-~~Since libemergent and libpsinc make no distinction between debug and release builds (under linux the symbols are
+~~Since libpsinc makes no distinction between debug and release builds (under linux the symbols are
 stripped out to a separate file that is only used where necessary) the static libraries are effectively release
 builds and therefore cannot be linked into a debug msvc build. It should be trivial to manually update the solution 
 to produce both debug and release builds.~~
