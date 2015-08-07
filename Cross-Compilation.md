@@ -25,15 +25,10 @@ and then choose the posix option in both cases.
 
 ### libemergent
 
-Clone [libemergent](https://github.com/emergent-design/libemergent) and then run:
-```bash
-$ cd libemergent
-$ premake5 --os=windows gmake
-$ make CXX=x86_64-w64-mingw32-g++
-```
-Make it available to other projects by copying or symlinking the following:
-  * ```libemergent/include/emergent``` to ```/usr/x86_64-w64-mingw32/include/```
-  * ```libemergent/lib/emergent.dll``` to ```/usr/x86_64-w64-mingw32/lib/```
+Clone [libemergent](https://github.com/emergent-design/libemergent) and then make sure the headers
+are available on the include path, for example by copying or symlinking:
+```libemergent/include/emergent``` to ```/usr/x86_64-w64-mingw32/include/```
+
 
 ### libpsinc
 
