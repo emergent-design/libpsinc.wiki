@@ -24,7 +24,7 @@ Prerequisites
 Linux
 -----
 
-Install the libemergent library.
+Install the libemergent library and then:
 
 ```bash
 $ sudo apt-get install build-essential libusb-1.0-0-dev
