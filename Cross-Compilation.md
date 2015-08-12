@@ -62,13 +62,15 @@ Then use the following script to configure it (easier to keep it in a script in 
     CROSS_COMPILE=x86_64-w64-mingw32- -xplatform win32-g++ \
     -qt-zlib -qt-libpng -qt-freetype -qt-harfbuzz -qt-pcre \
     -no-glib -no-icu -no-iconv -no-dbus -no-qml-debug \
-    -skip qtconnectivity -skip qtwebkit \
-    -opensource -confirm-license -release
+    -skip qtconnectivity -skip qtwebkit -skip qtactiveqt -skip qtcanvas3d \
+    -opensource -confirm-license -release -prefix /opt/qt5-win-x64
 ```
 
 After running the script you can call ```make``` and then go and have a cup of tea.
 
-Once it has finished the simplest way to reference it is to symlink the ```qtbase``` directory somewhere, for example ```/opt/qt5-win```.
+Finally ```sudo make install``` will install all appropriate files to "/opt/qt5-win-x64".
+
+----- Once it has finished the simplest way to reference it is to symlink the ```qtbase``` directory somewhere, for example ```/opt/qt5-win```.
 
 ### iconograph-qt
 
@@ -76,7 +78,7 @@ To then build a Qt application such as iconograph-qt:
 
 ```bash
 $ cd libpsinc/cpp
-$ PATH=/opt/qt5-win/bin:$PATH qmake -spec win32-g++ -o iconograph-qt.make iconograph-qt.pro
+$ PATH=/opt/qt5-win-x64/bin:$PATH qmake -spec win32-g++ -o iconograph-qt.make iconograph-qt.pro
 $ make -f iconograph-qt.make
 ```
 
