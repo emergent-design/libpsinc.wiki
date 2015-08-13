@@ -70,7 +70,6 @@ After running the script you can call ```make``` and then go and have a cup of t
 
 Finally ```sudo make install``` will install all appropriate files to "/opt/qt5-win-x64".
 
------ Once it has finished the simplest way to reference it is to symlink the ```qtbase``` directory somewhere, for example ```/opt/qt5-win```.
 
 ### iconograph-qt
 
