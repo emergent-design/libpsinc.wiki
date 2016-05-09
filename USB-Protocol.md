@@ -235,7 +235,7 @@ This allows you to have, for example, a single device index representing tempera
 
 ### Query
 
-Sending a query command (0x2f) will return the following structure.
+Sending a query command ```0x2f``` will return the following structure.
 
 ```
  0: Index              -> which device was queried
