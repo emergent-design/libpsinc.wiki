@@ -18,8 +18,8 @@ Camera camera;
 camera.Initialise();
 
 // Alternatively you can specify a regex allowing you to target a particular camera. 
-// The USB serial descriptor can contain both the serial number and user assigned ID 
-// for the camera, so to target any serial number but a specific ID for example:
+// The USB serial descriptor can contain both the serial number and user assigned name 
+// for the camera, so to target any serial number but a specific name for example:
 camera.Initialise(".*:myid");
 
 // Additionally you can specify a callback function for handling connection events
@@ -116,8 +116,9 @@ int width = camera.aliases[0].width->Get();
 
 ## Devices
 
+Devices provide a common way of communicating with additional pieces of hardware connected to an instrument and ome aspects of the instrument itself are exposed as devices. For example, reading the serial number of a camera can be performed as follows:
+```cpp
+string serial = camera.devices["Serial"].Read();
+```
 
-Reference application - iconograph
-C API
-C# API
 
