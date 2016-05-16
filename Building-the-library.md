@@ -8,7 +8,7 @@ all other platforms it must be built from source and manually installed.
 Building
 ========
 
-We use [premake4](http://industriousone.com/premake) to generate files for make, but it can also be used to generate
+We use [premake5](http://industriousone.com/premake) to generate files for make, but it can also be used to generate
 project files for a variety of IDEs such as CodeLite, Code::Blocks and Visual Studio. On Ubuntu it can be installed
 via apt-get, otherwise it should be [downloaded](http://industriousone.com/premake/download) and made available on the path.
 
@@ -62,7 +62,7 @@ Windows (msvc)
   * Copy the emergent header directory to the include folder of libpsinc.
 
 ```cmd
-> premake5 vs2010
+> premake5 vs2013
 ```
 
 The generated solution can then be opened in Visual Studio, updated to the latest version and then
@@ -74,15 +74,4 @@ built.
 To build a msvc project that uses libpsinc you must ensure that all of the headers described above can be found 
 and the project must link against psinc.lib, FreeImage.lib and libusb-1.0.lib.
 
-~~Since libpsinc makes no distinction between debug and release builds (under linux the symbols are
-stripped out to a separate file that is only used where necessary) the static libraries are effectively release
-builds and therefore cannot be linked into a debug msvc build. It should be trivial to manually update the solution 
-to produce both debug and release builds.~~
-
-There is now a premake5 script that supports debug/release and x32/x64 configurations when generating visual studio solutions without affecting the standard linux build. At the time of writing premake5 was available as a [nightly release](http://sourceforge.net/projects/premake/files/Premake/nightlies/).
-
-premake5 also supports VS2013 as an action:
-
-```cmd
-> premake5 vs2013
-```
+The premake script supports debug/release and x32/x64 configurations when generating visual studio solutions without affecting the standard linux build.
