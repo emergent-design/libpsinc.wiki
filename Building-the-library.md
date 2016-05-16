@@ -1,8 +1,9 @@
 Installation
 ============
 
-Under Ubuntu there are 64-bit packages [available to download](http://downloads.emergent-design.co.uk/libpsinc/). For
-all other platforms it must be built from source and manually installed.
+There are 64-bit packages [available to download](http://downloads.emergent-design.co.uk/libpsinc/) for Ubuntu and Windows. The Windows archives also include a build of the example application _iconograph_ along with the relevant dependencies.
+
+For all other platforms it must be built from source and manually installed.
 
 
 Building
