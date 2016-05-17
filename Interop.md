@@ -1,6 +1,6 @@
 # C API
 
-Although libpsinc is primarily a C++ library, v0.1 introduces a set of C wrapper functions for both the driver and the emergent ```Image<>``` class. Although it does not contain the full functionality of the C++ API it is simpler to use from other languages, see [src/psinc-cs](https://github.com/emergent-design/libpsinc/tree/master/src/psinc-cs) for an example C# interop library.
+Although libpsinc is primarily a C++ library, v0.1 introduces a set of C wrapper functions for both the driver and emergent ```Image<>``` classes. Although it does not contain the full functionality of the C++ API it is simpler to use from other languages, see [src/psinc-cs](https://github.com/emergent-design/libpsinc/tree/master/src/psinc-cs) for an example C# interop library.
 
 Please refer to the [header file](https://github.com/emergent-design/libpsinc/blob/master/include/psinc.h) for more information.
 
