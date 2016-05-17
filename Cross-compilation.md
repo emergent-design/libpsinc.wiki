@@ -44,7 +44,7 @@ Optionally, make it available to other projects as with libemergent.
 
 ### Qt
 
-To build iconograph-qt you will need a working build of [Qt5](http://www.qt.io/). Here is how to create a version with minimal dependencies suitable for cross-compilation.
+To build iconograph you will need a working build of [Qt5](http://www.qt.io/). Here is how to create a version with minimal dependencies suitable for cross-compilation.
 
 ```bash
 $ git clone git://code.qt.io/qt/qt5.git
@@ -71,14 +71,14 @@ After running the script you can call ```make``` and then go and have a cup of t
 Finally ```sudo make install``` will install all appropriate files to "/opt/qt5-win-x64".
 
 
-### iconograph-qt
+### iconograph
 
-To then build a Qt application such as iconograph-qt:
+To then build a Qt application such as iconograph:
 
 ```bash
 $ cd libpsinc/cpp
-$ PATH=/opt/qt5-win-x64/bin:$PATH qmake -spec win32-g++ -o iconograph-qt.make iconograph-qt.pro
-$ make -f iconograph-qt.make
+$ PATH=/opt/qt5-win-x64/bin:$PATH qmake -spec win32-g++ -o iconograph.make iconograph.pro
+$ make -f iconograph.make
 ```
 
 ### Deployment
