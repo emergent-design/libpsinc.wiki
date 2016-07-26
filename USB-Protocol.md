@@ -22,9 +22,9 @@
 		<td align="center"><sub>Expected Size High</sub><br />0x00 - 0xff</td>
 	</tr>
 	<tr>
-		<td align="right">Reset Chip</td>
+		<td align="right">Reset</td>
 		<td align="center"><sub>Command</sub><br />0x02</td>
-		<td align="center"><sub>Null   </sub><br />0x00</td>
+		<td align="center"><sub>Level  </sub><br />0x00 - 0x01</td>
 		<td align="center"><sub>Null   </sub><br />0x00</td>
 		<td align="center"><sub>Null   </sub><br />0x00</td>
 		<td align="center"><sub>Null   </sub><br />0x00</td>
@@ -183,6 +183,14 @@ If the command is a "Write Block" then the bytes that follow it are not a 5-byte
 
 Unlike other data packets in the protocol, the values in the page are high-low byte order and not low-high.
 
+
+## Reset
+
+The reset command 0x02 can trigger different levels of reset:
+```
+0x00: Full chip reset
+0x01: Communication buffers reset
+````
 
 ## Query Camera
 
