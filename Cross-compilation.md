@@ -83,9 +83,9 @@ $ make -f iconograph.make
 
 ### Deployment
 
-To actually run on Windows a number of libraries will need to be included:
-* ```libgcc_s_seh-1.dll``` can be found in ```/usr/lib/gcc/x86_64-w64-mingw32/4.9-posix/```
-* ```libstdc++-6.dll``` can be found in ```/usr/lib/gcc/x86_64-w64-mingw32/4.9-posix/```
+To actually run on Windows a number of libraries will need to be included (ubuntu 16.04):
+* ```libgcc_s_seh-1.dll``` can be found in ```/usr/lib/gcc/x86_64-w64-mingw32/5.3-posix/```
+* ```libstdc++-6.dll``` can be found in ```/usr/lib/gcc/x86_64-w64-mingw32/5.3-posix/```
 * ```libwinpthread-1.dll``` can be found in ```/usr/x86_64-w64-mingw32/lib/```
 * ```FreeImage.dll```, ```libusb-1.0.dll``` and ```psinc.dll``` can be found as described above.
 * ```Qt5Core.dll```, ```Qt5Gui.dll``` and ```Qt5Widgets.dll``` can be found in ```qt5/qtbase/lib```
