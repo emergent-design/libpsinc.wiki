@@ -116,7 +116,7 @@ int width = camera.aliases[0].width->Get();
 
 ## Devices
 
-Devices provide a common way of communicating with additional pieces of hardware connected to an instrument and ome aspects of the instrument itself are exposed as devices. For example, reading the serial number of a camera can be performed as follows:
+Devices provide a common way of communicating with additional pieces of hardware connected to an instrument and some aspects of the instrument itself are exposed as devices. For example, reading the serial number of a camera can be performed as follows:
 ```cpp
 string serial = camera.devices["Serial"].Read();
 ```
