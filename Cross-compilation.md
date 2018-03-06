@@ -33,7 +33,7 @@ are available on the include path, for example by copying or symlinking:
 ### libpsinc
 
 ```bash
-$ cd libpsinc/cpp/
+$ cd libpsinc
 $ premake5 --os=windows gmake
 $ make CXX=x86_64-w64-mingw32-g++
 ```
@@ -76,7 +76,7 @@ Finally ```sudo make install``` will install all appropriate files to "/opt/qt5-
 To then build a Qt application such as iconograph:
 
 ```bash
-$ cd libpsinc/cpp
+$ cd libpsinc
 $ PATH=/opt/qt5-win-x64/bin:$PATH qmake -spec win32-g++ -o iconograph.make iconograph.pro
 $ make -f iconograph.make
 ```
