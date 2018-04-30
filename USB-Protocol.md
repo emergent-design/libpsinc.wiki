@@ -3,7 +3,6 @@
 <table>
 	<tr><th></th><th></th><th colspan="5">Command Byte</th></tr>
 	<tr><th>Group</th><th>Command Type</th><th>0</th><th>1</th><th>2</th><th>3</th><th>4</th></tr>
-
 	<tr>
 		<td align="right" rowspan="6">Capture/Control</td>
 		<td align="right">Capture</td>
@@ -53,7 +52,6 @@
 		<td align="center"><sub>...               </sub><br />0x00 - 0xff</td>
 		<td align="center"><sub>Expected Size High</sub><br />0x00 - 0xff</td>
 	</tr>
-
 	<tr>
 		<td align="right" rowspan="4">Registers</td>
 		<td align="right">Write Register</td>
@@ -87,7 +85,6 @@
 		<td align="center"><sub>Null        </sub><br />0x00       </td>
 		<td align="center"><sub>Null        </sub><br />0x00       </td>
 	</tr>
-
 	<tr>
 		<td align="right" rowspan="7">I/O</td>
 		<td align="right">Write Device</td>
