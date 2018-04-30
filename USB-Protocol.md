@@ -216,9 +216,9 @@ increasing the header size (up to a maximum of 255 bytes).
 
 **Configuration Bitmask**
 
-| **Bit**         | 7        | 6        | 5        | 4        | 3        | 2        | 1        | 0     |
-|----------------:|----------|----------|----------|----------|----------|----------|----------|-------|
-| **Description** | Reserved | Reserved | Reserved | Reserved | Reserved | Reserved | Reserved | Bayer |
+| **Bit**         | 7          | 6        | 5        | 4        | 3        | 2        | 1        | 0     |
+|----------------:|------------|----------|----------|----------|----------|----------|----------|-------|
+| **Description** | Flash mode | Reserved | Reserved | Reserved | Reserved | Reserved | Reserved | Bayer |
 
 
 ## Device Channels
